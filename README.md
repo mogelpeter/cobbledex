@@ -1,5 +1,12 @@
 # CobbleDex
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-718096?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-NeoForge%201.21.1-4a5568?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/status-work%20in%20progress-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-Java%20%2B%20JavaScript-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+
 A NeoForge 1.21.1 mod for Cobblemon multiplayer servers. Embeds a lightweight HTTP server that serves a live Pokédex website showing caught and seen Pokémon for every online player, with real-time updates pushed to the browser via SSE.
 
 ---
